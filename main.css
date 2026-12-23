@@ -23,6 +23,7 @@ textarea {
 
 /* || VARIABLES*/
 :root {
+    color-scheme: only light;
     /* FONTS */
     --FF: "Nunito", sans-serif;
     --FF-HEADINGS: "Fugaz One", cursive;
@@ -39,7 +40,7 @@ textarea {
     --HEADER-COLOR: #fff;
     --HERO-BGCOLOR: rgba(236, 99, 213, 0.527);
     --HERO-COLOR: #FFF;
-    --HIGHLIGHT-COLOR: rgba(51, 108, 177, 0.849);
+    --HIGHLIGHT-COLOR: #336cb1;
     --LINK-ACTIVE: rgba(218, 126, 142, 0.726);
     --LINK-COLOR: #000;
     --LINK-HOVER: hsla(0, 0%, 0%, 0.6);
@@ -56,24 +57,6 @@ textarea {
     /* STANDARD MARGIN */
     --MARGIN: clamp(1em, 2.5vh, 1.5em) 0;
 
-}
-
-@media (prefers-color-scheme: dark) {
-    :root {
-        --BGCOLOR-FADE: gray;
-        --BGCOLOR: #000;
-        --BODY-BGCOLOR: #333;
-        --BORDER-COLOR: whitesmoke;
-        --FONT-COLOR: whitesmoke;
-        --HEADER-COLOR: whitesmoke;
-        --HERO-COLOR: #333;
-        --HIGHLIGHT-COLOR: whitesmoke;
-        --LINK-ACTIVE: rgba(245, 167, 180, 0.863);
-        --LINK-ACTIVE: rgba(245, 167, 180, 0.9);
-        --LINK-COLOR: whitesmoke;
-        --LINK-HOVER: rgba(245, 167, 180, 0.863);
-        --NAV-COLOR: rgb(20, 20, 20);
-    }
 }
 
 /* ||||| UTILITY CLASSES */
