@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <meta name="description" content="Shugyo Gift Store is a demo with a sample menu and a gift collection.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="shugyo-print.webp" type="image/webp">
+    <link rel="stylesheet" href="main.css">
+    <script src="js/main.js" defer></script>
+    <title>Shugyo Gift Store</title>
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="header__h1"><span>Shugyo Gift Store</span></h1>
+        <p class="demo-banner">Demo shop · No orders or payments</p>
+        <nav class="header__nav" aria-label="Shop pages">
+            <ul class="header__ul">
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+                <li>
+                    <a href="#menu">Menu</a>
+                </li>
+                <li>
+                    <a href="hours.html">Hours</a>
+                </li>
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+        <section class="hero hero--shugyo">
+            <h2 class="hero__h2">Welcome!</h2>
+            <figure>
+                <img src="cupcakes.webp" alt="Pink and lavender frosted cupcakes" width="1152" height="494" class="cupCake" >
+                <figcaption class="offscreen">Cupcakes</figcaption>
+            </figure>
+            <!-- shugyo goes on top here -->
+            <figure class="shugyo-mascot">
+                <img src="shugyo-mascot.webp" alt="Chibi Shugyo smiling and holding a pink gift bag, with silver pigtails, headphones and a long scarf" width="650" height="650" fetchpriority="high">
+            </figure>
+        </section>
+
+          
+        <main class="main">
+            <article id="menu" class="main__article menu">
+                <section>
+                    <h2 class="menu__h2">Sample Menu</h2>
+                    <p class="merch-jump"><a href="#merch">Accessories &amp; gifts ↓</a></p>
+                    <table class="menu__container">
+                        <caption class="offscreen">Sample menu items</caption>
+                        <thead>
+                            <tr>
+                                <th class="menu__header" scope="col">Item</th>
+                                <th class="menu__header" scope="col">Quantity</th>
+                                <th class="menu__header" scope="col">Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <th class="menu__item menu__cr" scope="row" rowspan="3">Cupcakes</th>
+                                <td class="menu__item">1</td>
+                                <td class="menu__item">$1.50</td>
+                        </tr>
+                        <tr>
+                                <td class="menu__item">2</td>
+                                <td class="menu__item">$2.50</td>
+                        </tr>
+                        <tr>
+                                <td class="menu__item">3</td>
+                                <td class="menu__item">$3.50</td>
+                        </tr>
+                            <tr>
+                            <th class="menu__item menu__sf" rowspan="3">Donuts</th>
+                                <td class="menu__item">1</td>
+                                <td class="menu__item">$2.50</td>
+                            </tr>
+                            <tr>
+                                <td class="menu__item">2</td>
+                                <td class="menu__item">$3.50</td>
+                            </tr>
+
+                            <tr>
+                                <td class="menu__item">3</td>
+                                <td class="menu__item">$4.50</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td class="menu__item menu__ds"  colspan="3">Drinks &amp; sweets $2</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </section>
+
+                <br>
+                
+                <p class="center">
+                    <a href="#">Back To Top</a>
+                </p>
+            </article>
+
+                <section id="merch" class="main__article demo-products" aria-labelledby="merch-heading">
+                <h2 id="merch-heading">Accessories &amp; gifts</h2>
+                <p>Pink, plum, and lavender pieces featuring Shugyo in different outfits and poses. Product photos are mockups and prices are examples in USD.</p>
+                <!-- just pretend prices for the shop demo -->
+                <h3>Apparel &amp; accessories</h3><ul class="demo-grid">
+                <li><img class="product-photo" src="products/cap.webp" alt="Plum cap featuring chibi Shugyo" width="640" height="640" loading="lazy"><div><strong>Plum cap</strong><span>$12.00</span></div></li>
+                <li><img class="product-photo" src="products/hoodie.webp" alt="Pink hoodie featuring chibi Shugyo" width="640" height="640" loading="lazy"><div><strong>Pink hoodie</strong><span>$29.00</span></div></li>
+                <li><img class="product-photo" src="products/bracelet.webp" alt="Charm bracelet featuring chibi Shugyo" width="640" height="640" loading="lazy"><div><strong>Charm bracelet</strong><span>$8.00</span></div></li>
+                </ul>
+                <h3>Gifts</h3><ul class="demo-grid">
+                <li><img class="product-photo" src="products/mug.webp" alt="Bow mug featuring chibi Shugyo" width="640" height="640" loading="lazy"><div><strong>Bow mug</strong><span>$10.00</span></div></li>
+                <li><img class="product-photo" src="products/keychain.webp" alt="Shugyo keychain featuring chibi Shugyo" width="640" height="640" loading="lazy"><div><strong>Shugyo keychain</strong><span>$6.00</span></div></li>
+                <li><img class="product-photo" src="products/stickers.webp" alt="Sticker sheet featuring chibi Shugyo" width="640" height="640" loading="lazy"><div><strong>Sticker sheet</strong><span>$4.00</span></div></li>
+                <li><img class="product-photo" src="products/phone-case.webp" alt="Phone case featuring chibi Shugyo" width="640" height="640" loading="lazy"><div><strong>Phone case</strong><span>$14.00</span></div></li>
+                <li><img class="product-photo" src="products/tote.webp" alt="Mini tote bag featuring chibi Shugyo" width="640" height="640" loading="lazy"><div><strong>Mini tote bag</strong><span>$11.00</span></div></li>
+                </ul>
+                </section>
+        </main>
+
+        <footer class="footer">
+        <p>
+            <span class="nowrap">Copyright &copy; <time id="year"></time></span>
+            <span class="nowrap">Shugyo Gift Store</span>
+        </p>
+</footer>
+</body>
+</html>
