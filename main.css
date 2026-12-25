@@ -427,3 +427,70 @@ tfoot td {
 }
 .hero--shugyo .shugyo-mascot {bottom: 7px; height: 91%;}
 .hero--shugyo .shugyo-mascot img {position:absolute;inset:0;}
+
+/* Preview only: small gift-boutique details for the approved layout. */
+:root {
+    --ink-plum: #42273c;
+    --berry: #813c61;
+    --blossom: #fff1f7;
+    --paper: #fffafd;
+    --petal-edge: #e9bdd1;
+    --lilac: #f2e9f9;
+    --BODY_BGCOLOR: var(--paper);
+    --FONT-COLOR: var(--ink-plum);
+    --HIGHLIGHT-COLOR: var(--berry);
+    --LINK-COLOR: var(--berry);
+    --LINK-HOVER: #60314c;
+    --LINK-ACTIVE: #60314c;
+    --NAV-COLOR: #fff9fc;
+    --BORDER-COLOR: var(--petal-edge);
+    --HEADER-BGCOLOR: #f6c1d8;
+    --HEADER-COLOR: var(--ink-plum);
+    --HERO-BGCOLOR: #fff2f8;
+    --HERO-COLOR: var(--berry);
+}
+.header__h1 {letter-spacing:.07em;padding-block:.33em;text-shadow:0 1px 0 #ffedf6;}
+.header__h1::after {display:none;}
+.header__nav {box-shadow:none;border-top:1px solid #f5d4e3;border-bottom:1px solid var(--petal-edge);}
+.header__ul {gap:.5rem;padding:.45rem .15rem;}
+.header__ul a {display:block;padding:.26rem clamp(.42rem,2vw,.83rem);border:1px solid #e8bdd2;border-radius:999px;background:var(--blossom);font-weight:750;font-size:.9rem;text-decoration:none;}
+.header__ul a:hover,.header__ul a:focus-visible {background:var(--lilac);text-decoration:underline;}
+.hero {position:relative;}
+.hero::before {content:"";position:absolute;inset:auto 0 -1px;z-index:3;height:9px;background:radial-gradient(circle at 9px 9px,var(--paper) 8px,transparent 8.5px) repeat-x 0 0 / 18px 9px;pointer-events:none;}
+.hero__h2 {top:12px;transform:rotate(-3deg);border-radius:12px;padding:.3em .62em;animation:none;border:1px solid #f4cfe2;box-shadow:0 2px 6px #60314c28;font-size:clamp(1rem,4vw,1.7rem);}
+.main {padding-inline:clamp(12px,4vw,32px);}
+.main__article {scroll-margin-top:11rem;}
+#menu,#merch {scroll-margin-top:11rem;}
+.main__article h2 {letter-spacing:.04em;line-height:1.15;}
+.boutique-kicker {color:var(--berry);font-size:.73rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase;margin:0 0 .35rem;}
+.menu {padding:clamp(.8rem,3vw,1.25rem);border:1px solid var(--petal-edge);border-radius:22px;background:#fff;box-shadow:0 4px 0 #f9e2ed;}
+.menu__h2 {margin:0 0 .85rem;}
+.merch-jump {margin:0 0 .8rem;}
+.merch-jump a {display:inline-block;border-radius:999px;border:1px solid #e2bfd9;background:var(--lilac);padding:.33em .75em;}
+.menu__container {gap:0;overflow:hidden;border:1px solid var(--petal-edge);border-radius:14px;margin-bottom:0;}
+.menu__container .menu__header,.menu__container .menu__item {border:0;border-bottom:1px solid #f1d7e5;border-right:1px solid #f1d7e5;border-radius:0;padding:clamp(.49rem,1.7vw,.7rem) .23rem;}
+.menu__container .menu__header {background:#f6eaf9;color:#613764;font-size:.94rem;}
+.menu__container :is(.menu__cr,.menu__sf,.menu__ds) {background:var(--blossom);color:var(--berry);font-size:.95rem;}
+.menu__container :is(td,th):last-child {border-right:0;}
+.menu__container tfoot .menu__ds {border:0;}
+.menu > br {display:none;}
+.menu > .center {margin-top:.85rem;font-size:.84rem;font-weight:750;}
+.demo-products {padding-top:.5rem;}
+.demo-products h2 {margin-bottom:.4rem;}
+.demo-products h3 {border-bottom:1px dashed #d198b6;padding-bottom:.35em;color:#663f6d;}
+.demo-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;}
+.demo-grid li {border-radius:15px;background:#fff;border-color:#e9c8db;box-shadow:0 3px 0 #f7e4ee;}
+.demo-grid .product-photo {aspect-ratio:1;object-fit:contain;background:#f4deed;}
+.demo-grid li>div {padding:.5rem;gap:.25rem;color:var(--ink-plum);}
+.demo-grid li span {background:var(--blossom);color:var(--berry);padding:.17em .4em;border-radius:999px;font-weight:750;}
+.main__article:not(.menu):not(.demo-products) {padding:1.1rem;border-radius:18px;border:1px solid var(--petal-edge);background:#fff;box-shadow:0 4px 0 #f9e2ed;min-height:0;}
+.main__article:not(.menu):not(.demo-products) h2 {margin-bottom:.55rem;}
+.main__article dl {background:var(--blossom);border-radius:12px;margin-top:1em;padding:.8em;}
+.main__article dt {color:var(--berry);font-weight:800;}
+.main__article dd:not(:last-child) {margin-bottom:.55em;}
+.cake {width:100%;display:block;}
+.footer {background:var(--blossom);border-top:1px solid var(--petal-edge);color:var(--berry);margin-top:1.3rem;}
+@media (min-width:576px) {
+    .demo-grid {grid-template-columns:repeat(3,minmax(0,1fr));}
+    #menu,#merch,.main__article {scroll-margin-top:8.5rem;}
+}
